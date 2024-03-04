@@ -53,3 +53,21 @@
    11.The 'send_mails' method establishes a connection to the SMTP server, logs in with the provided credentials, and then sends the emails with the rendered templates and attachments(if present).
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:pnl-:
+## SOURCE-: Stallion/Accounts/pnl.py-:
+### Description-: 
+    1.The 'PnlSave' class is used to calculate and save the end-of-day(EOD) prices, charges, profit and loss(PNL), and net investment(PNI) for positions 
+      in the database.
+    2.The 'save' method saves the calculated values to the database.
+    3.The 'generate_pnl_excel' method fetches trade exit data for the account, filters the data based on the position status, and then generates an Excel 
+      sheet with the PNL details.
+    4.The 'closed' method in the 'PnlSave' class fetches trade exit data for positions that are no longer active('position_active=False').
+    5.The 'create_df' function converts the fetched data into a pandas DataFrame and performs data preprocessing, finally the function returns the 
+      processed DataFrame.
+    6.The 'expiry' method in the 'PnlSave' class processes the expiry data of closed positions.
+    7."OpenPositions" sheet to the Excel workbook and fills it with the open positions.
+    8. The remaining sheets are created based on 'expiry' and also calculate 'charges' and 'pnl'.
+    9.It calculates the 'charges' and 'pnl' based on 'expiry' in the 'Summary' sheet, and provides details on 'of_open' in the 'OpenPositions' sheet.
+
+
