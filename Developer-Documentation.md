@@ -71,3 +71,19 @@
     9.It calculates the 'charges' and 'pnl' based on 'expiry' in the 'Summary' sheet, and provides details on 'of_open' in the 'OpenPositions' sheet.
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:Seeddata-:
+## SOURCE-: Stallion/Accounts/seeddata.py-:
+### Description-: 
+    1.The create two classes: 'Seed' and 'Seed2'. The 'Seed' class has a method 'save_nifty_stock_group', which saves a list of stock names to 
+      'StockGroup' named 'Nifty50'.
+    2.The 'Seed2' class has a method 'save_nifty_next_50_stock_group', which saves a list of stock names to a 'StockGroup' named 'NiftyNext50'.
+    3.A class 'Seed' with method to save stock groups and balance futures to a database.
+    4.The 'save_balance_futures' method saves a list of stock names to 'StockGroup' named 'NiftyNextBalance'. it performs similar checks as the other 
+      methods.
+    5.'Seed' that contains method for adding various elements to a database, such as algorithms, strategies, accounts, investments, and subscriptions.
+    6.'change_subscription': changes the subscription from one algorithm to another.
+    7.'add_position': Adds a new position to the database.
+    8.'add_subscription': Adds a new subscription to the database. 
+
+
