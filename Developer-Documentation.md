@@ -17,4 +17,20 @@
     8.This method updates the "HTH Comparison" sheet in the google sheet with shadow potions data from an Excel file.
     9.The 'append_shadow_mtms' method calculates mark-to-market (MTM) values for shadow positions and appends them to the google sheet.
    10.The 'restore_shadow_postions' method within the 'GoogleSheetEdit' class iterates through active non-hedge accounts and retrieves data from the 
-      google sheet for each account.
+      google sheet for each account.  
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-: KillSwitch-:
+## SOURCE-: Stallion/Accounts/killswitch.py-:
+### Description-: 
+    1.This code defines an asynchronous function 'exit_all_trades' that is responsible for exiting all trades based on certain criteria. it first 
+      retrieves all active subscriptions and their corresponding logs.
+    2.It runs the 'run' method of the 'TradesMailer' class to send trade-related emails.
+    3.The 'exit_trades_for_account' function exits trades for a specific account and side. it first retrieves subscriptions for the given account that 
+      are active and not hedges.
+    4.For each position, it calls the 'exit' method of the strategy class to exit the trade.
+    5.The 'reverse_trade_exit' function reverses trade exits for a given account and side. it retrieves the appropriate strategy class from the 'alogs' 
+      module, initializes and instance of this class, and calls its 'exit_reversed'.
+    6.It then updates the Subscription data to reflect the reversal and sends trade-related emails using the 'TradesMailer' class.
+
