@@ -34,3 +34,22 @@
       module, initializes and instance of this class, and calls its 'exit_reversed'.
     6.It then updates the Subscription data to reflect the reversal and sends trade-related emails using the 'TradesMailer' class.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:Mail-:
+## SOURCE-: Stallion/Accounts/mail.py-:
+### Description-: 
+    1.The 'BaseMailer' class is a template for creating mailers that send trade-related eamils.
+    2.It also contains a 'send-mail' method that sends the eamil using SMTP. The class uses jinja2 for templating and aioSMTP for asynchronous SMTP.
+    3.The 'TradesMailer' class is a subclass of 'BaseMailer' that sends trade-related emails.
+    4.The 'send_mails' method sends the emails using SMTP, while the 'send_mail' method sends a single email.
+    5.The email is sent using the 'send_message' method of the SMTP server.
+    6.The 'run' method within the 'TradesMailer' class is wrapper for the 'send_mails' method. it is used to execute the email sending process.
+    7.The 'subject' variable is set based on the 'rollover' or 'reverse' flags. A 'Trades_mail' object is then created with the rendered templates, 
+      subject, and attachment(if present).
+    8.The 'Trades_mail' object is appended to the 'mails' list.
+    9.The 'TradesMailer' class sends trade-related emails, while the 'PositionsMailer' class sends position-related emails.
+   10.The 'run_for_account' method in 'PositionsMailer' is responsible for sending position-related emails for a specific account.
+   11.The 'send_mails' method establishes a connection to the SMTP server, logs in with the provided credentials, and then sends the emails with the rendered templates and attachments(if present).
+
+
