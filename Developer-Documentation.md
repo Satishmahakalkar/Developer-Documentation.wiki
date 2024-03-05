@@ -137,3 +137,14 @@
     3.This code segment sets up an algorithm for Nifty balance futures trading, initializes it with specific parameters and calculates the investment per 
       stock based on the total investment and the number of stocks in the stock group.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgo-:
+## SOURCE-: Stallion/algos /niftyfuturesalgo.py-:
+### Description-: 
+    1.Initialization:
+     The init method initializes the NiftyFuturesAlgo class by calling the init method of the superclass BaseAlgoExit.
+     It passes specific parameters ("strategy2" and "Nifty50") along with any additional keyword arguments passed to the constructor.
+
+    2.this code segment sets up an algorithm for trading Nifty futures with the specified strategy and name parameters.
+
