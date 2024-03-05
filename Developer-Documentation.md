@@ -347,6 +347,17 @@
        additional functionalities specific to trading Nifty Next 50 index futures with profit and loss risk management strategies.
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50futuresalgomodrms-:
+## SOURCE-: Stallion/algos /niftynext50futuresalgomodrms.py-:
+### Description-:
+    1. The 'NiftyNext50FuturesAlgoModRMS' class appears to be a modified version of the NiftyNext50AlgoPnlRMS class.
+    2. likely implementing alterations or customizations specific to trading Nifty Next 50 index futures with profit and loss risk management strategies.
+    3. The init method initializes the algorithm by calling the initialization method of the superclass ('NiftyNext50AlgoPnlRMS').
+
+
+
+
 
 
 
