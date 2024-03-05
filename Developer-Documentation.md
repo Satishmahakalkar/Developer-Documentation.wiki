@@ -102,5 +102,11 @@
          instrument. Appends exit trades to the list of trades.
     5.The 'BaseAlgoStrat' class implements functionalities related to a specific trading strategy. The class encapsulates logic for data retrieval, 
       decision-making and position management within the context of the defined trading strategy.
-    6.Handles the logic for executing trades based on a predefined strategy for each stock associated with the algorithm
+    6.Handles the logic for executing trades based on a predefined strategy for each stock associated with the algorithm's stock group.
+    7.It calculates the investment per stock, determines buy/sell decisions, and executes trades accordingly.
+    8.Execution: Before starting trading, it exit all positions. inherits from 'BaseAlgoStrat' and includes specific methods for exiting positions.
+    9.The code manages the storage, entry, and exit of positions within the trading algorithm. it handles both existing and new positions based on stored 
+      data and current market conditions.
+   10.This code segment manages the trading process for multiple subscriptions, including determining market conditions, processing subscription-specific 
+      data, exiting postions based on predefined criteria.
 
