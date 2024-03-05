@@ -357,7 +357,13 @@
 
 
 
-
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50futuresalgos7rms-:
+## SOURCE-: Stallion/algos /niftynext50futuresalgos7rms.py-:
+### Description-:
+    1. The 'NiftyNext50FuturesAlgoS7RMS' class seems to be an extension of the 'NiftyNext50AlgoPnlRMS' class.
+    2. likely implementing modifications or additional functionalities specific to trading Nifty Next 50 index futures with profit and loss risk 
+       management strategies, specifically tailored for strategy 7.
 
 
 
