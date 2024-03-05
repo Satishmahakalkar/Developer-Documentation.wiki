@@ -220,4 +220,19 @@
       strategies. 
     4.The 'NiftyFuturesAlgoS7' class encapsulates a trading algorithm designed for Nifty Futures trading with a specific exit strategy, utilizing 
       functionalities provided by its superclass BaseAlgoExit.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgos7rms-:
+## SOURCE-: Stallion/algos /niftyfuturesalgos7rms.py-:
+### Description-: 
+    1.Implementing a trading algorithm tailored for Nifty Futures trading with a focus on profit and loss risk management strategies. 
+    2.Purpose: The class is intended for trading Nifty Futures with a specific trading strategy defined by "strategy7". Additionally, it incorporates 
+      profit and loss risk management strategies provided by its superclass.
+    3.Flexibility: By inheriting from 'BaseAlgoPnlRMS', the class inherits and potentially overrides methods and attributes related to profit and loss 
+      risk .
+    4.The 'NiftyFuturesAlgoS7RMS' class encapsulates a trading algorithm designed for Nifty Futures trading with a specific trading strategy 
+      ("strategy7") .
+      and incorporates profit and loss risk management strategies, utilizing functionalities provided by its superclass 'BaseAlgoPnlRMS'.
+      management. 
       
