@@ -366,15 +366,39 @@
        management strategies, specifically tailored for strategy 7.
 
 
-
-
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50futuresalgos9rms-:
+## SOURCE-: Stallion/algos /niftynext50futuresalgos9rms.py-:
+### Description-:
+    1. The init method initializes the algorithm by calling the initialization method of the superclass (NiftyNext50AlgoPnlRMS).
+       It passes specific arguments "strategy9" and "NiftyNext50" along with any additional keyword arguments provided (**kwargs).
+    2. The 'NiftyNext50FuturesAlgoS9RMS' class seems to be an extension of the 'NiftyNext50AlgoPnlRMS' class.
+    3. likely implementing modifications or additional functionalities specific to trading Nifty Next 50 index futures with profit and loss risk 
+       management strategies, specifically tailored for strategy 9.
 
 
       
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50gapexit-:
+## SOURCE-: Stallion/algos /niftynext50gapexit.py-:
+### Description-:
+    1.The 'init' method initializes the algorithm by calling the initialization method of the superclass (NiftyGapExit).
+    2.It passes any positional and keyword arguments received to the superclass initialization method.
+    3.Additionally, it sets the 'index_ticker' attribute to "NIFTY NEXT 50", presumably indicating that this algorithm is specifically designed for 
+      analyzing and trading the NIFTY NEXT 50 index.
+    4.The 'NiftyNext50GapExit' class appears to be a specialized version of the 'NiftyGapExit' class, likely implementing modifications or additional 
+      functionalities specific to trading the NIFTY NEXT 50 index.
+    
 
 
-
-
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50pricebandexit-:
+## SOURCE-: Stallion/algos /niftynext50pricebandexit.py-:
+### Description-:
+    1.The init method initializes the algorithm by calling the initialization method of the superclass (NiftyPriceBandExit).
+    2.Additionally, it sets the 'index_ticker' attribute to "NIFTY NEXT 50" and adjusts the 'nifty_movement_allowed' attribute to 0.3.
+    3.The 'NiftyNext50PriceBandExit' class appears to be a specialized version of the 'NiftyPriceBandExit' class, likely implementing modifications or 
+      additional functionalities specific to trading the NIFTY NEXT 50 index with specific price band exit criteria.
      
  
 
