@@ -87,3 +87,20 @@
     8.'add_subscription': Adds a new subscription to the database. 
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:algos -:
+## SOURCE-: Stallion/algos /basealgo.py-:
+### Description-: 
+    1.The code appears to be a skeleton framework for implementing algorithmic trading strategies.
+    2.Charge Calculation: The static method 'charges_calculate' is intended to calculate charges associated with trading, such as brokerage fees, 
+      exchange fees, and stamp duty.
+    3.This method seems to handle the entry point for executing trades within the algorithmic trading system, creating trade and position objects, 
+      calculating charges, and updating relevant fields before saving them to the database.
+    4.rollover Method:
+      A) Function: Executes rollover for active positions.
+      B) Steps: Fetches active positions and iterates over instruments expiring today. performs an exit for each position with the corresponding future 
+         instrument. Appends exit trades to the list of trades.
+    5.The 'BaseAlgoStrat' class implements functionalities related to a specific trading strategy. The class encapsulates logic for data retrieval, 
+      decision-making and position management within the context of the defined trading strategy.
+    6.Handles the logic for executing trades based on a predefined strategy for each stock associated with the algorithm
+
