@@ -110,3 +110,17 @@
    10.This code segment manages the trading process for multiple subscriptions, including determining market conditions, processing subscription-specific 
       data, exiting postions based on predefined criteria.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:fnobancheck-:
+## SOURCE-: Stallion/algos /fnobancheck.py-:
+### Description-: 
+    1.Initialization: Initialize the algorithm by fetching the algorithm details from the database.
+    2.Fetching FNO Ban List: Parses the CSV data and extracts the banned stock tickers.
+    3.Run Method: Runs the algorithm. Calls the 'get_fno_ban_list' method to retrieve banned stock tickers.
+    4.Logs the banned stock tickers
+    5.Iterates over subscriptions and retrieves additional data related to each subscription.
+    6.Saves the banned stock tickers data for each subscription.
+    7.The code fetches the FNO ban list, logs banned stock tickers, and saves the banned stock tickers data for each active subscription associated with 
+      the algorithm.
+
