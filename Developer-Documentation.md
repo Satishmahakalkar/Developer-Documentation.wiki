@@ -324,6 +324,22 @@
 
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50futuresalgomod-:
+## SOURCE-: Stallion/algos /niftynext50futuresalgomod.py-:
+### Description-:
+    1.The 'init' method initializes the algorithm. It calls the initialization method of the superclass ('BaseAlgoExit') with specific arguments 
+      ("strategy2mod" and "NiftyNext50") along with any additional keyword arguments provided (**kwargs).
+    2.'get_investment_per_stock' Method: This method calculates the investment per stock based on the total investment.
+       It takes the total investment as input and calculates the total number of stocks associated with the stock group.
+    3. The 'NiftyNext50FuturesAlgoMod' class appears to be an algorithm designed for trading modified Nifty Next 50 index futures.
+    4.It inherits functionality from the 'BaseAlgoExit' class and provides a method for calculating the investment per stock based on the total 
+      investment and the number of stocks associated with the stock group.
+
+
+
+
+
 
       
 
