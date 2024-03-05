@@ -196,3 +196,13 @@
        with this class.
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgomodrms-:
+## SOURCE-: Stallion/algos /niftyfuturesalgomodrms.py-:
+### Description-: 
+    1.'NiftyFuturesAlgoModRMS', which inherits from the BaseAlgoPnlRMS class defined in the algos.basealgo module.
+    2. This method is called 'init' and marked as asynchronous with async.
+    3. The 'NiftyFuturesAlgoModRMS' class encapsulates a trading algorithm designed for Nifty Futures trading with a focus on profit and loss risk 
+       management, utilizing the functionalities provided by its superclass BaseAlgoPnlRMS.
+    4. Purpose: The class is likely intended for trading Nifty Futures with a focus on managing profit and loss risks effectively. The specific 
+       implementation details of the trading strategy are not provided here but may be contained within the superclass or implemented elsewhere.
