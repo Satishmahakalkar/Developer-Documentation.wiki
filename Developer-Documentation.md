@@ -338,6 +338,18 @@
 
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50futuresalgomod2rms-:
+## SOURCE-: Stallion/algos /niftynext50futuresalgomod2rms.py-:
+### Description-:
+    1. The 'init' method initializes the algorithm by calling the initialization method of the superclass ('NiftyNext50AlgoPnlRMS').
+    2. The 'NiftyNext50FuturesAlgoMod2RMS' class seems to be an extension of the 'NiftyNext50AlgoPnlRMS' class, likely implementing modifications or 
+       additional functionalities specific to trading Nifty Next 50 index futures with profit and loss risk management strategies.
+
+
+
+
+
 
 
 
