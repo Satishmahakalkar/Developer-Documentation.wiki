@@ -297,6 +297,20 @@
       algorithms.
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50algopnlrms-:
+## SOURCE-: Stallion/algos /niftynext50algopnlrms.py-:
+### Description-:
+    1.Initialization Method (init): It overrides the initialization method of the superclass ('BaseAlgoPnlRMS').
+    2.The 'NiftyNext50GapExit' algorithm is presumably another algorithm in the system, and this class seems to have a dependency on it.
+    3.'get_investment_per_stock' Method: This method calculates the investment per stock based on the total investment.
+    4. The 'NiftyNext50AlgoPnlRMS' class seems to be a specific algorithm implementation tailored for managing profit and loss risks in trading Nifty 
+       Next 50 index stocks.
+    5. It initializes certain parameters and retrieves the Algo object associated with another algorithm (NiftyNext50GapExit) as part of its 
+       initialization process. Additionally, it provides a method for calculating the investment per stock based on the total investment.
+      
+
+
 
 
 
