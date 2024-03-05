@@ -401,4 +401,185 @@
       additional functionalities specific to trading the NIFTY NEXT 50 index with specific price band exit criteria.
      
  
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50s2shadowanalysis-:
+## SOURCE-: Stallion/algos /niftynext50s2shadowanalysis.py-:
+### Description-:
+    1.It passes specific arguments "strategy2mod2" and "NiftyNext50" along with any additional keyword arguments provided (**kwargs).
+    2.The NiftyNext50S2ShadowAnalysis class seems to be an extension of the 'ShadowAnalysis' class, likely implementing modifications or additional 
+      functionalities specific to analyzing shadows or signals for trading the NIFTY NEXT 50 index with strategy 2 modifications.
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50s7shadowanalysis-:
+## SOURCE-: Stallion/algos /niftynext50s7shadowanalysis.py-:
+### Description-:
+    1.The 'init' method initializes the algorithm by calling the initialization method of the superclass (ShadowAnalysis).
+    2.The 'NiftyNext50S7ShadowAnalysis' class seems to be an extension of the 'ShadowAnalysis' class, likely implementing modifications or additional 
+      functionalities specific to analyzing shadows or signals for trading the NIFTY NEXT 50 index with strategy 7.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50s9shadowanalysis-:
+## SOURCE-: Stallion/algos /niftynext50s9shadowanalysis.py-:
+### Description-:
+    1.It passes specific arguments "strategy9" and "NiftyNext50" along with any additional keyword arguments provided (**kwargs).
+    2.The 'NiftyNext50S9ShadowAnalysis' class appears to be an extension of the 'ShadowAnalysis' class, likely implementing modifications or additional 
+      functionalities specific to analyzing shadows or signals for trading the NIFTY NEXT 50 index with strategy 9.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyoptionhedgealgo-:
+## SOURCE-: Stallion/algos /niftyoptionhedgealgo.py-:
+### Description-:
+    1.'NiftyOptionHedgeAlgo', which appears to be an algorithm for trading options on the NIFTY 50 index while hedging against risks.
+    2. The class imports necessary modules and classes from the project and external libraries.
+    3. Risk Calculation Method (risk_percent): The 'risk_percent' method calculates the risk percentage based on net exposure.
+    4.Price Retrieval Methods ('get_price', 'get_nifty_price', 'get_nifty_option_price', 'get_nearest_nifty_option'): These methods retrieve prices for 
+      instruments and options related to the NIFTY 50 index.
+    5.Rollover Check Method (should_rollover): The s'hould_rollover' method checks if a position should be rolled over, considering the 'roll_on_expiry' 
+      parameter.
+    6.Main Trading Logic (run): The 'run' method executes the main trading logic for each active subscription.
+    7.The 'NiftyOptionHedgeAlgo' class seems to be a sophisticated algorithm designed for trading NIFTY 50 options with risk management techniques, 
+      including hedging strategies and rollover mechanisms.
+
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftypricebandexit-:
+## SOURCE-: Stallion/algos /niftypricebandexit.py-:
+### Description-:
+    1.The 'init' method initializes the algorithm by calling the initialization method of the superclass (NiftyGapExit).
+    2.Additionally, it sets the 'nifty_movement_allowed' attribute to '0.4', indicating the threshold for price movements allowed before triggering an 
+    exit signal.
+    3.Method Override (nifty_price_increase_percent): The 'nifty_price_increase_percent' method is overridden to calculate the percentage increase in 
+      Nifty prices.
+    4.Run Method Override (run): The run method is overridden to implement the specific logic for exiting positions based on price band criteria.
+    5.Depending on the calculated exit conditions, it retrieves the relevant positions and exits them accordingly by fetching the latest price (Ltp) and 
+      calling the exit method.
+    6.The 'NiftyPriceBandExit' class extends the functionality of the 'NiftyGapExit' class by implementing a price band exit strategy for Nifty positions 
+      based on specific percentage movements in the Nifty index.
+
+     
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftys2shadowanalysis-:
+## SOURCE-: Stallion/algos /niftys2shadowanalysis.py-:
+### Description-:
+    1.The class imports the 'ShadowAnalysis' class from the 'algos.shadowanalysis' module.
+    2.The init method initializes the algorithm by calling the initialization method of the superclass (ShadowAnalysis).
+    3.The 'NiftyS2ShadowAnalysis' class seems to be an extension of the 'ShadowAnalysis; class, likely implementing modifications or additional 
+      functionalities specific to shadow analysis for a trading strategy called "strategy2mod2" applied to the Nifty50 index.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftys7shadowanalysis-:
+## SOURCE-: Stallion/algos /niftys7shadowanalysis.py-:
+### Description-:
+    1.It passes specific arguments "strategy7" and "Nifty50" along with any additional keyword arguments provided (**kwargs).
+    2.the 'NiftyS7ShadowAnalysis' class appears to be an extension of the 'ShadowAnalysis' class, likely implementing modifications or additional 
+      functionalities specific to shadow analysis for a trading strategy called "strategy7" applied to the Nifty50 index.
+
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftys9shadowanalysis-:
+## SOURCE-: Stallion/algos /niftys9shadowanalysis.py-:
+### Description-:
+    1.The 'init' method initializes the algorithm by calling the initialization method of the superclass (ShadowAnalysis).
+    2.It provides specific arguments "strategy9" and "Nifty50" for initialization, along with any additional keyword arguments passed (**kwargs).
+    3.the 'NiftyS9ShadowAnalysis' class seems to be an extension of the 'ShadowAnalysis' class, tailored for conducting shadow analysis specific to a 
+      trading strategy denoted as "strategy9" applied to the Nifty50 index.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:pricebandexitalgo-:
+## SOURCE-: Stallion/algos /pricebandexitalgo.py-:
+### Description-:
+    1.Utility Methods (get_todays_price and get_yesterdays_price):
+      'get_todays_price': Retrieves the current price of the given instrument.
+      'get_yesterdays_price': Retrieves the price of the given position's instrument from the previous day.
+    2.Run Method (run):
+      The run method is responsible for executing the main logic of the algorithm.
+      It retrieves active subscriptions associated with the algorithm's accounts and iterates through each subscription.
+    3.the 'PriceBandExitAlgo' class implements an algorithmic trading strategy that exits positions if the current price exceeds a specified percentage 
+      increase or decrease compared to the previous day's closing price
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:resultsexitalgo-:
+## SOURCE-: Stallion/algos /resultsexitalgo.py-:
+### Description-:
+    1.It begins by obtaining the stock tickers from the results using the 'get_results_stock_names' method inherited from the 'ResultsHedgeAlgo' class.
+    2.For each position, it fetches the latest price (LTP) using the Ltp model and exits the position with this price using the exit method inherited 
+      from the 'ResultsHedgeAlgo' class.
+    3.The 'ResultsExitAlgo' class extends the functionality of the 'ResultsHedgeAlgo' class by implementing an exit strategy based on the results of 
+      certain stock tickers.
+  
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:resultshedgealgo-:
+## SOURCE-: Stallion/algos /resultshedgealgo.py-:
+### Description-:
+    1.Helper Methods:
+      'get_results_stock_names': This method fetches stock names of companies announcing results for the current or next business day from an external 
+       API (BSE India).
+       'get_option': This method fetches an appropriate option for hedging based on the current stock price and the desired side (BUY or SELL).
+    2.Run Method (run):
+      The run method is overridden to implement specific logic for this algorithm.
+      It begins by fetching the stock names from the 'get_results_stock_names' method.
+    3.For each account, if there are futures positions without corresponding hedge positions, appropriate hedge positions are created using options 
+      fetched from the 'get_option' method.
+    4.The 'ResultsHedgeAlgo' class implements an algorithm that manages hedge positions based on the results announcement of specific stocks. It 
+      dynamically adjusts hedge positions by entering or exiting options based on the results stock names fetched from an external source.
+
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:resultsshadowban-:
+## SOURCE-: Stallion/algos /resultsshadowban.py-:
+### Description-:
+    1.Run Method (run):
+      The run method is overridden to implement specific logic for this algorithm.
+      It begins by fetching the stock names from the 'get_results_stock_names' method inherited from 'ResultsHedgeAlgo'.
+      It logs the fetched stock names.
+    2.If the primary subscription and subscription data exist, it updates the list of banned stocks in the subscription data with the fetched stock 
+      tickers and saves the changes.
+    3.The 'ResultsShadowBan' class implements an algorithm that updates the list of banned stocks in subscription data based on the stock names 
+      associated with result announcements. 
+    4.It extends the functionality of the 'ResultsHedgeAlgo' algorithm by adding shadow banning capability.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:shadowanalysis-:
+## SOURCE-: Stallion/algos /shadowanalysis.py-:
+### Description-:
+ 
+
+ 1.Utility Methods:
+   - `max_value_at_risk`: Calculates the maximum value at risk based on the investment.
+   - `get_old_price` and `get_current_price`: Fetch historical and current prices for instruments respectively.
+   - `get_investment_per_stock`: Calculates investment per stock based on the stock group.
+   - `get_qty`: Calculates quantity based on investment and current price for a given instrument and account.
+   - `get_data_for_stock` and `get_price_for_stock`: Fetch historical data and current price for a given stock respectively.
+   - `get_shadow_mtms`: Calculates various metrics related to shadow positions.
+   - `should_enter`, `should_exit`, `should_reverse`, and `should_exit_reverse`: Methods to determine whether to enter, exit, reverse positions based on 
+      various criteria.
+   - `generate_stock_calls`: Generates trading calls for stocks based on a strategy.
+   - `update_shadow_position_mtm`: Updates the mark-to-market (MTM) value for a shadow position.
+   - `save_shadow_portfolio`: Saves the shadow portfolio based on trading calls.
+   - `update_shadow_mtm`: Updates MTM values for shadow positions.
+   - `enter_from_shadow`, `enter_reverse_from_shadow`, `exit_from_shadow`, `exit_reversed`, `exit_all`: Methods for entering, exiting, and reversing 
+      positions based on shadow strategy.
+
+2.    Run Method (`run`): This method executes the main logic of the algorithm, iterating over subscriptions, updating positions, and making trade 
+      decisions based on various criteria.
+
+3.    Rollover Method (`rollover`): This method handles the rollover process for positions, updating them to the next contract's instruments when the 
+      current contracts expire.
+
+      the `ShadowAnalysis` class implements a sophisticated algorithm for managing positions in a trading environment, incorporating shadow strategies 
+      and various trade modes.
+
 
