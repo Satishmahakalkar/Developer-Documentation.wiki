@@ -174,8 +174,15 @@
       with this class.
 
 
-
-
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgomod2-:
+## SOURCE-: Stallion/algos /niftyfuturesalgomod2.py-:
+### Description-: 
+    1.'NiftyFuturesAlgoMod2', which also inherits from the BaseAlgoExit class defined in the algos.basealgo module.
+    2. This class appears to represent another trading algorithm specifically designed for Nifty Futures.
+    3. It extends the base class BaseAlgoExit, which probably contains shared functionalities related to trading exit strategies.
+    4. The init method is likely used for initializing various parameters and settings necessary for running this modified trading strategy associated 
+       with this class.
 
 
 
