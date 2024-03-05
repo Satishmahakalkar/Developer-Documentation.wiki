@@ -251,7 +251,20 @@
       and incorporates profit and loss risk management strategies, utilizing functionalities provided by its superclass 'BaseAlgoPnlRMS'.
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftygapexit-:
+## SOURCE-: Stallion/algos /niftygapexit.py-:
+### Description-:
+    1.The 'NiftyGapExit' class is designed as a trading algorithm specifically tailored for Nifty Futures trading.
+    2.Inherits from 'BaseAlgo', suggesting it's part of a framework or system for implementing various trading strategies.
+    3.Sets parameters such as 'nifty_movement_allowed' (a threshold for Nifty price movement) and index_ticker (the Nifty 50 index ticker).
+    4.'nifty_price_increase_percent' Method: Calculates the percentage increase in the Nifty 50 index price since the last trading session.
+    5.Database Interaction: Interacts with database models ('Algo', 'Interval', 'Ltp', 'Ohlc', 'Position', 'Subscription', 'SubscriptionData', 
+     'TradeSide') for fetching OHLC data, managing positions, and updating subscription information.
+    6.The 'NiftyGapExit' algorithm monitors the Nifty 50 index's price movement and makes decisions to exit positions based on predefined criteria, 
+      utilizing data fetched from a database and updating subscription information accordingly.
+      
 
-
-
+     
+ 
 
