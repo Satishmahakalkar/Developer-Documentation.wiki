@@ -148,3 +148,15 @@
 
     2.this code segment sets up an algorithm for trading Nifty futures with the specified strategy and name parameters.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgocapallocs7-:
+## SOURCE-: Stallion/algos /niftyfuturesalgocapallocs7.py-:
+### Description-: 
+    1.This class seems to be designed for implementing a specific algorithm related to Nifty Futures.
+    2.trading with risk management and capital allocation functionalities. It extends a base class.
+    3.'BaseRMSCapAlloc', which might contain common functionalities related to risk management and capital allocation across different trading 
+       strategies.
+    4.The init method is likely used for initializing various parameters and settings necessary for running the trading strategy associated with this 
+      class.
+
