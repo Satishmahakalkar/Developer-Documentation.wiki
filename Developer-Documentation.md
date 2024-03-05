@@ -311,6 +311,17 @@
       
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftynext50futuresalgo-:
+## SOURCE-: Stallion/algos /niftynext50futuresalgo.py-:
+### Description-:
+    1.'get_investment_per_stock' Method: This method calculates the investment per stock based on the total investment.
+       It takes the total investment as input and calculates the total number of stocks associated with the stock group.
+    2.It then divides the total investment by the total number of stocks and adds a buffer of 10% to the investment per stock.
+    3.The NiftyNext50FuturesAlgo class appears to be an algorithm designed for trading Nifty Next 50 index futures. 
+    4.It inherits functionality from the 'BaseAlgoExit' class and provides a method for calculating the investment per stock based on the total 
+      investment and the number of stocks associated with the stock group.
+
 
 
 
