@@ -235,4 +235,23 @@
       ("strategy7") .
       and incorporates profit and loss risk management strategies, utilizing functionalities provided by its superclass 'BaseAlgoPnlRMS'.
       management. 
-      
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgos9rms-:
+## SOURCE-: Stallion/algos /niftyfuturesalgos9rms.py-:
+### Description-:
+    1.This class inherits from the 'BaseAlgoPnlRMS' class. This indicates that it incorporates functionalities related to profit and loss risk management 
+      into its trading logic.
+    2.The class is intended for trading Nifty Futures with a specific trading strategy defined by "strategy9".
+    3.By inheriting from 'BaseAlgoPnlRMS', the class inherits and potentially overrides methods and attributes related to profit and loss risk 
+      management.
+    4.The 'NiftyFuturesAlgoS9RMS' class encapsulates a trading algorithm designed for Nifty Futures trading with a specific trading strategy 
+      ("strategy9") .
+      and incorporates profit and loss risk management strategies, utilizing functionalities provided by its superclass 'BaseAlgoPnlRMS'.
+
+
+
+
+
+
