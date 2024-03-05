@@ -160,3 +160,22 @@
     4.The init method is likely used for initializing various parameters and settings necessary for running the trading strategy associated with this 
       class.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgomod-:
+## SOURCE-: Stallion/algos /niftyfuturesalgomod.py-:
+### Description-: 
+    1.This method is called init and marked as asynchronous with async. It takes in arbitrary keyword arguments kwargs.
+    2. Within this method, it first awaits the initialization of the superclass BaseAlgoExit using super().init(...), passing arguments "strategy2mod" 
+       and "Nifty50" along with any additional keyword arguments (**kwargs).
+    3.This class appears to be another trading algorithm implementation tailored for Nifty Futures.
+    4.It extends a base class BaseAlgoExit, which might contain common functionalities related to trading exit strategies.
+    5.The init method is likely used for initializing various parameters and settings necessary for running this modified trading strategy associated 
+      with this class.
+
+
+
+
+
+
+
