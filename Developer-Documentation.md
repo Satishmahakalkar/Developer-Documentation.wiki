@@ -206,3 +206,18 @@
        management, utilizing the functionalities provided by its superclass BaseAlgoPnlRMS.
     4. Purpose: The class is likely intended for trading Nifty Futures with a focus on managing profit and loss risks effectively. The specific 
        implementation details of the trading strategy are not provided here but may be contained within the superclass or implemented elsewhere.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftyfuturesalgos7-:
+## SOURCE-: Stallion/algos /niftyfuturesalgos7.py-:
+### Description-: 
+    1.Inheritance: The class inherits from the 'BaseAlgoExit' class. This suggests that it incorporates functionalities related to trading exit 
+      strategies into its logic.
+    2.Purpose: The class is likely intended for trading Nifty Futures with a specific exit strategy defined by "strategy7". 
+               The exact details of this strategy are not provided here but may be contained within the superclass or implemented elsewhere.
+    3.Flexibility: By inheriting from 'BaseAlgoExit', the class inherits and potentially overrides methods and attributes related to trading exit 
+      strategies. 
+    4.The 'NiftyFuturesAlgoS7' class encapsulates a trading algorithm designed for Nifty Futures trading with a specific exit strategy, utilizing 
+      functionalities provided by its superclass BaseAlgoExit.
+      
