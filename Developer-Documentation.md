@@ -124,3 +124,16 @@
     7.The code fetches the FNO ban list, logs banned stock tickers, and saves the banned stock tickers data for each active subscription associated with 
       the algorithm.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:niftybalancefuturesalgo-:
+## SOURCE-: Stallion/algos /niftybalancefuturesalgo.py-:
+### Description-: 
+    1.Initializaton: The class Initializes by calling the 'init' method of the superclass 'BaseAlgoExit' with specific parameters along with any 
+      additional keyword arguments passed to the constructor.
+    2.Investment Calculation: The 'get_investment_per_stock' method calculates the Investment per stock for the algorithm. It fetches the total number of 
+      stocks associated with the 'StockGroupMap' for the current stock group. It divides the total Investment by three times the total number of stocks 
+      and then addsa 10% buffer with 'Decimal(1.10)'.
+    3.This code segment sets up an algorithm for Nifty balance futures trading, initializes it with specific parameters and calculates the investment per 
+      stock based on the total investment and the number of stocks in the stock group.
+
