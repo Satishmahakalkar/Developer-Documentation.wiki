@@ -676,3 +676,42 @@
    - `set_password()`, `verify_password()`: Password utility functions.
       These models define the database structure for storing information related to financial instruments, user accounts, trades, subscriptions, and 
       more. The utility functions help with password management.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /algoparallelconstruct.py-:
+### Description-:
+    1.The `AlgoParallelConstruct` class creates a Step Functions state machine to execute algorithms in parallel. Here's a summarized version:
+
+- Imports: Necessary module imports from AWS CDK and dependencies.
+- Class: Inherits from `Construct` with an `__init__` method.
+- Initialization: Initializes with `scope`, `id`, Lambda function (`lmd`), `mode`, and `schedules`.
+- Mode Handling: Configures different algorithm execution modes.
+- MainFunctionConstruct Instances: Creates instances for each algorithm.
+- Parallel Execution: Defines parallel branches for algorithm execution.
+- Chaining: Chains branches with additional states like waiting, placing trades, and checking trades.
+- Special Modes Handling: Executes additional algorithms for specific modes.
+- ChainParallelConstruct: Manages the entire state machine chain with schedules.
+
+  2.This class effectively creates a Step Functions state machine for orchestrating the parallel execution of algorithms with different configurations 
+    based on the provided mode.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /algoparallelcontructold.py-:
+### Description-:
+    1.The provided code defines an `AlgoParallelConstruct` class to manage the execution of multiple algorithms in parallel. Here's a summarized version 
+      of the code:
+      - Imports: Necessary module imports from AWS CDK and dependencies.
+      - Class Definition: Defines the `AlgoParallelConstruct` class inheriting from `Construct`.
+      - Constructor: Initializes the class with required parameters such as `scope`, `id`, Lambda function (`lmd`), `rollover`, `mode`, `exit_only`, 
+       `shadow_only`, `mailer`, and `schedules`.
+      - Mode Handling: Determines the action and algorithms to run based on the provided `mode`. 
+      - MainFunctionConstruct Instances: Creates instances for each algorithm to run.
+      - Parallel Execution: Defines parallel branches for running algorithms concurrently.
+      - Chaining: Chains branches together for sequential execution.
+      - ChainParallelConstruct: Manages the entire state machine chain with specified schedules.
+    2.This class effectively orchestrates the execution of multiple algorithms with various configurations in parallel or sequentially based on the 
+      provided parameters.
