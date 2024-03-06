@@ -652,7 +652,27 @@
 
 
 # EXTERNAL TASKS FOR EXECUTIONS-:
-## TITLE-:dataaggregator -:
-## SOURCE-: Stallion/dataaggregator /truedata/datasaver.py-:
+## TITLE-:database-:
+## SOURCE-: Stallion/database/models.py-:
 ### Description-:
-    
+    1.The provided code defines Tortoise models for a database schema, along with utility functions. Here's a concise summary:
+
+    2. Enums:
+   - `OptionType`, `Interval`, `TradeSide`, `ClientExcelType`: Enumerations for various options.
+
+    3. Models:
+   - `Stock`, `Future`, `Option`: Financial instruments and contracts.
+   - `Instrument`: Represents a financial instrument.
+   - `Ohlc`, `Ltp`: OHLC and last traded price data.
+   - `StockOldName`, `StockGroup`, `StockGroupMap`: Stock-related models.
+   - `User`, `UserAuth`, `Account`: User authentication and account models.
+   - `Strategy`, `Algo`, `Subscription`: Strategy and subscription models.
+   - `SubscriptionData`, `Investment`, `PnL`: Additional data models.
+   - `Trade`, `TradeExit`, `Position`: Trade and position related models.
+   - `TradesMail`, `SREAccount`, `ClientExcelAccount`: Other account-related models.
+   - `SREOrders`, `AccountEmail`: Order and email related models.
+
+  4. Utilities:
+   - `set_password()`, `verify_password()`: Password utility functions.
+      These models define the database structure for storing information related to financial instruments, user accounts, trades, subscriptions, and 
+      more. The utility functions help with password management.
