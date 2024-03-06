@@ -769,3 +769,48 @@
       `success` task, it indicates the completion of the state machine. After creating a new instance of the state machine, event rules are created based 
        on the schedules provided in the `schedules` list.
      4.The purpose of this code is to create an AWS Step Functions state machine and add tasks and schedules to it, all done through AWS CDK.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /failurealertsnsconstruct.py-:
+### Description-:
+    1.This code defines a custom AWS CDK construct called `FailureAlertSNSConstruct`, which sets up an SNS topic to send notifications for failures in 
+      AWS Step Functions executions.
+    2. Breakdown of what the code does:
+    1. It imports necessary modules from AWS CDK, including `aws_events`, `aws_events_targets`, `aws_stepfunctions`, `aws_sns`, and 
+       `aws_sns_subscriptions`.
+    2. The `FailureAlertSNSConstruct` class inherits from `Construct`, which is the base class for all constructs in AWS CDK.
+    3. In the constructor method `__init__`, it sets up an SNS topic named "notifyfails" using `sns.Topic`. It then subscribes an email address to this 
+       topic using `topic.add_subscription`.
+    4. It creates an event rule named "notify_on_fail" using `events.Rule`. This rule specifies that the SNS topic should be triggered when the source is 
+       "aws.status" and the detail type is "Step Functions Execution Status Change" with a status of either "FAILED" or "TIMED_OUT".
+    5. It defines a failure state using `sfn.Fail` and names it "FailureTest".
+    6. Finally, it creates a state machine named "failtest" using `sfn.StateMachine`, with the definition body constructed from the `fail_state` using 
+      `sfn.DefinitionBody.from_chainable`.
+
+    7. This construct sets up a mechanism to send notifications via SNS when AWS Step Functions executions fail or time out.
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /mainfunctionconstruct.py-:
+### Description-:
+    1.It imports necessary modules from AWS CDK, including aws_lambda, aws_stepfunctions_tasks, and aws_stepfunctions.
+    2.The MainFunctionConstruct class inherits from Construct, which is the base class for all constructs in AWS CDK.
+    3.Within the constructor, it creates a Step Functions task (tasks.LambdaInvoke) named "{id}-invoke". This task invokes the Lambda function lmd and 
+      passes a payload constructed from a dictionary containing the action and any additional keyword arguments provided (kwargs).
+    4.This construct encapsulates the logic to invoke a Lambda function as a Step Functions task, passing it an action and any additional arguments.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /runmainconstruct.py-:
+### Description-:
+    1.This code defines a custom AWS CDK construct called 'RunMainConstruct', which orchestrates the execution of multiple actions represented as AWS 
+      Lambda invocations.
+    2.It imports necessary modules such as TypedDict, List, and Construct from the appropriate libraries.
+    3.It imports custom constructs 'MainFunctionConstruct' and 'ChainParallelConstruct' from their respective modules (deployment.mainfunctionconstruct 
+      and deployment.chainparallelconstruct).
+    4.it instantiates a 'ChainParallelConstruct' instance, passing the constructed chain, Lambda function lmd, boolean flags, and schedules.
+    5.'RunMainConstruct' is a high-level construct for orchestrating multiple AWS Lambda invocations as Step Functions tasks, allowing for flexible 
+      configuration of actions and their execution order.
