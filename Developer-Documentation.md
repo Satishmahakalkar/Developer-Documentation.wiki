@@ -627,4 +627,26 @@
       future requests.
       logout(): Sends a DELETE request to logout the user session.
     4.This class provides methods to authenticate, fetch market data, and interact with a SocketIO server to receive real-time updates on market events.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:dataaggregator -:
+## SOURCE-: Stallion/dataaggregator /truedata/datasaver.py-:
+### Description-:
+    1.This code defines a class TrueData which serves as a client for interacting with the TrueData API to fetch market data and populate instruments. 
+    2.Initializes the class with _access_token attribute.
+    3.login(): Logs in to the TrueData API by sending a POST request with credentials. It retrieves and stores the access token for future requests.
+    4.Data Retrieval Methods:
+      get_bhavcopy(): Fetches the Bhavcopy (end-of-day price data) for a specified segment (EQ or FO) from the TrueData API.
+      get_symbol(): Generates a symbol string for a given instrument (stock, future, or option) based on its attributes.
+      save_historical_data_ltp(): Fetches and saves the last traded price (LTP) data for instruments.
+      save_historical_data(): Fetches and saves historical OHLC (open, high, low, close) data for a list of instruments.
+      save_historical_data_for_stocks(): Fetches and saves historical data for stocks.
+      save_historical_data_for_futures(): Fetches and saves historical data for futures.
+      save_ltp_all(): Fetches and saves LTP data for all instruments.
+      populate_instruments(): Fetches instrument data from the TrueData API and populates the database with instruments.
+    5.Helper Methods:
+      _get_base_symbol(): Determines the base symbol for a given stock.
+    6.These methods allow the user to authenticate with the TrueData API, fetch various types of market data, and populate the database with instruments. 
+      Additionally, the class provides methods for saving historical data and last traded price data for instruments.
     
