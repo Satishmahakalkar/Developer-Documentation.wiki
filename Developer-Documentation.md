@@ -616,5 +616,15 @@
     6. This code handles authentication using JWT tokens. If a valid JWT token is present in the incoming request headers, the user is authenticated; 
        otherwise, authentication fails.
 
-
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:dataaggregator -:
+## SOURCE-: Stallion/dataaggregator /sre/datasaver.py-:
+### Description-:
+    1.This code defines a class 'SREMarketData' which acts as a client for accessing market data from the SRE API.
+    2.Initialization:
+      Initializes class attributes like '_access_token', '_user_id', API endpoints, and a 'socketio.AsyncClient()' object.
+    3.login(): Authenticates the client by sending a POST request to the API with credentials. It retrieves and stores the access token and user ID for 
+      future requests.
+      logout(): Sends a DELETE request to logout the user session.
+    4.This class provides methods to authenticate, fetch market data, and interact with a SocketIO server to receive real-time updates on market events.
     
