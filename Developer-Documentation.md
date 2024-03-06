@@ -715,3 +715,57 @@
       - ChainParallelConstruct: Manages the entire state machine chain with specified schedules.
     2.This class effectively orchestrates the execution of multiple algorithms with various configurations in parallel or sequentially based on the 
       provided parameters.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /apiserverconstruct.py-:
+### Description-:
+    1.The 'ApiServerConstruct' class creates an API server using AWS CDK, consisting of a Lambda function and an API Gateway
+    2.ApiServerConstruct Class: This class inherits from the Construct class and defines the constructor method __init__.
+    3.The constructor initializes the class with parameters such as scope, id, db (an RDS database instance), and vpc (a Virtual Private Cloud).
+    4.It creates a Lambda function named 'apiserver_lambda'. The function is configured with the provided code location, runtime, handler function, 
+      environment variables, timeout, and VPC settings.
+    5.A Lambda REST API named 'apiserver' is created, with the Lambda function as its handler.
+    6. This construct sets up an API server using Lambda and API Gateway, with the Lambda function having access to the specified RDS database instance 
+       within the provided VPC.
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /app.py-:
+### Description-:
+    1.This script appears to be a Python AWS CDK (Cloud Development Kit) script used to define infrastructure and automation tasks for an AWS 
+      environment.
+    2.Defines a class StallionStack that extends Stack, which is a part of AWS CDK. This class represents a stack of AWS resources.
+    3. Initializes the stack and sets up various AWS resources such as VPC, Lambda functions, RDS database instances, Step Functions state machines, SNS 
+       topics, and API Gateway.
+    4.Methods:
+      notify_on_fail: Sets up an SNS topic and an event rule to send notifications when Step Functions executions fail or time out.
+      algo_job, rollover_job, holiday_check_job, ltp_save_job: Define methods to create Step Functions tasks for various tasks such as running 
+      algorithms, performing rollover, checking holidays, and saving LTP (Last Traded Price) data.
+      run_algo_shadow_only, run_algos_regular, run_algos_rectification: Define methods to orchestrate the execution of algorithms, including handling 
+      regular execution and rectification.
+      run_rollover, save_historical_data, save_pnl, run_price_band_check, run_nifty_gap_check, run_nifty_price_band_exit, place_sre_trades, 
+      populate_instruments, shadow_sheet_positions, shadow_sheet_futures_price, exit_all_trades: Define methods to orchestrate various other tasks such 
+      as rollover, saving historical data, saving P&L (Profit and Loss), checking price bands.
+    5.This script seems to automate various trading-related tasks and operations in an AWS environment, including executing trading algorithms, managing 
+      data, and handling failures.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:deployment -:
+## SOURCE-: Stallion/deployment /chainparallelconstruct.py-:
+### Description-:
+    1.This code is using AWS CDK to create an AWS Step Functions state machine. The `ChainParallelConstruct` is a custom construct that defines the state 
+      machine. It orchestrates several tasks in a coordinated manner and manages events scheduled to occur at specific times.
+    2.The constructor of this construct takes several arguments:
+      - `scope` and `id`: Mandatory parameters for an AWS CDK construct.
+      - `lmd`: Represents an AWS Lambda function used to execute various tasks within the Step Function.
+      - `ltp_eq`, `ltp_fo`, `ltp_ohlc`: Boolean parameters indicating whether to run the `ltp_save` task or not.
+      - `chain`: An `aws_stepfunctions.Chain` object defining the sequence of tasks in the state machine.
+      - `schedules`: A list of `aws_events.Schedule` objects representing events scheduled to occur at specific times.
+
+     3.The state machine's chain is constructed using tasks like `is_holiday`, `ltp_save`, and `holiday_choice`. After any task executes and reaches the 
+      `success` task, it indicates the completion of the state machine. After creating a new instance of the state machine, event rules are created based 
+       on the schedules provided in the `schedules` list.
+     4.The purpose of this code is to create an AWS Step Functions state machine and add tasks and schedules to it, all done through AWS CDK.
