@@ -583,3 +583,38 @@
       and various trade modes.
 
 
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:app-:
+## SOURCE-: Stallion/apiserver /app.py-:
+### Description-:
+    1.JWT Authentication: The application uses JWT (JSON Web Tokens) for authentication. The 'JWTAuthBackend' middleware authenticates incoming requests 
+      using JWT tokens.
+    2.Endpoints: There are several endpoints that provide users with different information:
+       /accounts: Provides information about accounts.
+      /algos: Provides information about available algorithms.
+     /prices/{mode}: Provides market prices, based on the segment mode.
+    /accounts/{account_id:int}/pnl/{mode}: Provides Profit and Loss (P&L) information for.
+    3.Database Interactions: Tortoise ORM is used for interacting with the database. Tortoise ORM is an asynchronous Python ORM used for executing 
+      database queries.
+      Error Handling: HTTPException is used for error handling. It's a built-in feature of Starlette for handling HTTP errors.
+      Middleware: Middleware is used for authentication. It verifies JWT tokens and authenticates requests.
+    4.This is a robust asynchronous web application that provides trading-related information to users and authenticates their requests.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:utils-:
+## SOURCE-: Stallion/apiserver /utils.py-:
+### Description-:
+    1.This code implements a JWT (JSON Web Token) authentication backend for the Starlette framework. It authenticates incoming requests using JWT 
+      tokens.
+    2. Necessary modules are imported such as datetime, Decimal, Enum, jwt (for JWT decoding), and modules related to Starlette.
+    3.serialize Function: This is a utility function that serializes a list of dictionaries. It converts Decimal values to float, datetime objects to 
+      string, and Enum values to their actual values.
+    4.'JWTAuthBackend' Class: This class inherits from the 'AuthenticationBackend' class, which is a base class for authentication backends in Starlette.
+    5.If the "Authorization" header is present, the JWT token is extracted. The token is decoded using 'jwt.decode', where it is verified against 
+      'settings.SECRET'. If the token is invalid or cannot be decoded, an 'AuthenticationError' is raised.
+    6. This code handles authentication using JWT tokens. If a valid JWT token is present in the incoming request headers, the user is authenticated; 
+       otherwise, authentication fails.
+
+
+    
