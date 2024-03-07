@@ -896,7 +896,3 @@
 
 
 
-# EXTERNAL TASKS FOR EXECUTIONS-:
-## TITLE-:.gitignore -:
-## SOURCE-: Stallion/.gitignore  -:
-### Description-:
