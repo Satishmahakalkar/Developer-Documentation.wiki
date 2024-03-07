@@ -579,7 +579,7 @@
 3.    Rollover Method (`rollover`): This method handles the rollover process for positions, updating them to the next contract's instruments when the 
       current contracts expire.
 
-      the `ShadowAnalysis` class implements a sophisticated algorithm for managing positions in a trading environment, incorporating shadow strategies 
+4.    The `ShadowAnalysis` class implements a sophisticated algorithm for managing positions in a trading environment, incorporating shadow strategies 
       and various trade modes.
 
 
