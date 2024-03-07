@@ -814,3 +814,18 @@
     4.it instantiates a 'ChainParallelConstruct' instance, passing the constructed chain, Lambda function lmd, boolean flags, and schedules.
     5.'RunMainConstruct' is a high-level construct for orchestrating multiple AWS Lambda invocations as Step Functions tasks, allowing for flexible 
       configuration of actions and their execution order.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:migrations-:
+## SOURCE-: Stallion/migrations/0_20230828182810_init.sql -:
+### Description-:
+    1.This SQL code creates tables to manage financial instruments such as stocks, futures, and options, along with their relevant information such as 
+      ticker symbols, expiry dates, strikes prices.
+    2."1tp" table: Tracks the last traded price (LTP) for instruments, with columns for ID, price, timestamp, and a reference to the instrument.
+    3."stockoldmap"Table: Maps stock to their respective groups, with columns for ID, stock ID, and group ID.
+    4."strategy"Tabble: Defines trading strategies, with a single column for ID.
+    5.These tables provide a structure for storing and organizing various financial data points and relationship within a database.
+    6."tradeexit"Table: stores information about trade exits, including IDs of the exit trade, position, and entry trade. These are linked to the main 
+       "trade" and "position" tables.
+
