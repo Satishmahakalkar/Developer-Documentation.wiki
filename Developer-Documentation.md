@@ -864,6 +864,39 @@
 
 
 # EXTERNAL TASKS FOR EXECUTIONS-:
-## TITLE-:strategies-:
-## SOURCE-: Stallion/strategies/strategy.py -:
+## TITLE-:tests-:
+## SOURCE-: Stallion/tests/maintest.py -:
+### Description-:
+    1.This code appears to be a unit test case written in python using the 'unittest' module to test functionality related to data aggregation and 
+      saving.
+    2.This code sets up a testing environment, creates test data, and tests the functionality of saving data using the 'TrueData' class.
+    3.This code defines a unit test suite divided into three classes named AlgoTest, SeedTest, and LambdaTest.
+    4.AlgoTest: The setUp and tearDown methods set up and clean up the test environment, respectively.
+      The test_run method initializes and runs an algorithm, followed by assertions such as checking the existence of a Trade and Position.
+    5.SeedTest: The setUp and tearDown methods set up and clean up the test environment, respectively.
+      The test_add_algo, test_add_strategy, test_investment, test_subscription, and test_nifty_stock_group methods test functions responsible for adding 
+      seed data.
+    6.LambdaTest: This class contains async test cases that test a lambda function. The _setUp method creates an instance of Seed.
+    7.This code defines a Python test suite with async test cases that test database interactions, algorithm execution, and seed data addition.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:.gitignore -:
+## SOURCE-: Stallion/.gitignore  -:
+### Description-:
+    1. `.venv`: Typically used to ignore virtual environment directories.
+    2. `__pycache__`: Ignores Python bytecode cache directories.
+    3. `*.pyc`: Ignores compiled Python files.
+    4. `/db.sqlite3*`: Ignores database files, possibly SQLite database.
+    5. `production.py` and `dev.py`: Ignores specific Python configuration files for production and development environments.
+    6. `*.zip`: Ignores ZIP files, which might be used for packaging or distribution.
+    7. `cdk.out`: Ignores AWS CDK output directory.
+    8. `bundle/`: Ignores bundle directory, possibly used for bundling files.
+    9.These patterns help to keep the version control repository clean and prevent irrelevant files from being tracked.
+
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:.gitignore -:
+## SOURCE-: Stallion/.gitignore  -:
 ### Description-:
