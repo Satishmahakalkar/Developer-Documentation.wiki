@@ -818,7 +818,7 @@
 
 # EXTERNAL TASKS FOR EXECUTIONS-:
 ## TITLE-:migrations-:
-## SOURCE-: Stallion/migrations/0_20230828182810_init.sql -:
+## SOURCE-: Stallion/migrations/models/0_20230828182810_init.sql -:
 ### Description-:
     1.This SQL code creates tables to manage financial instruments such as stocks, futures, and options, along with their relevant information such as 
       ticker symbols, expiry dates, strikes prices.
@@ -829,3 +829,41 @@
     6."tradeexit"Table: stores information about trade exits, including IDs of the exit trade, position, and entry trade. These are linked to the main 
        "trade" and "position" tables.
 
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:settings-:
+## SOURCE-: Stallion/settings/__init__.py -:
+### Description-:
+    1.If PRODUCTION is set: Import settings from production.py.
+      If PRODUCTION is not set: Import settings from dev.py.
+    2.This is typically used in Django projects to load different configurations for development and production environments, ensuring that sensitive 
+      information like database credentials and API keys are kept separate and secure.
+
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:settings-:
+## SOURCE-: Stallion/settings/dev.py -:
+### Description-:
+    1.Tortoise ORM Configuration: The default connection named "default" is defined, pointing to a SQLite database file named 'db.sqlite3'.
+      Model definitions are provided from two modules, 'database.models' and 'aerich.models', with the default connection set to "default".
+    2.TrueData Credentials: Placeholder variables (TRUEDATA_USERNAME and TRUEDATA_PASSWORD) are provided for storing credentials necessary for accessing 
+      a TrueData service or API.
+    3.This code segment lays the groundwork for database operations through Tortoise ORM, specifically targeting SQLite, and includes placeholders for 
+      TrueData service credentials that require actual values for authentication.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:strategies-:
+## SOURCE-: Stallion/strategies/strategy.py -:
+### Description-:
+    1.The code seems to define a function named process that likely analyzes financial market data to determine whether to buy, sell, or hold a financial 
+      asset.
+    2.The code sets up the structure for a function that analyzes financial market data, with type annotations indicating the expected input and output 
+      types. However, the actual implementation of the function's logic is missing and would need to be completed elsewhere.
+
+
+# EXTERNAL TASKS FOR EXECUTIONS-:
+## TITLE-:strategies-:
+## SOURCE-: Stallion/strategies/strategy.py -:
+### Description-:
